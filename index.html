@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>E3I Command Center</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="sidebar">
+        <h1>Demands</h1>
+        <div id="demand-list" class="demand-list"></div>
+      </aside>
+      <section class="detail-card" aria-labelledby="demand-title">
+        <header class="detail-header">
+          <div>
+            <p class="eyebrow">Demand detail</p>
+            <h2 id="demand-title"></h2>
+            <span id="demand-status" class="status-pill"></span>
+          </div>
+          <div class="summary" id="relationship-summary"></div>
+        </header>
+
+        <nav class="tabs" aria-label="Demand detail tabs">
+          <button type="button">Overview</button>
+          <button type="button" class="active">Relationships</button>
+          <button type="button">Activity</button>
+        </nav>
+
+        <section class="relationships-tab" aria-label="Relationships">
+          <div id="blocked-warning" class="blocked-warning" hidden></div>
+
+          <form id="relationship-form" class="relationship-form">
+            <label>
+              Related demand
+              <select id="target-demand" name="targetDemand"></select>
+            </label>
+            <label>
+              Relationship type
+              <select id="relationship-type" name="relationshipType"></select>
+            </label>
+            <button type="submit">Add relationship</button>
+          </form>
+
+          <div class="relationship-columns">
+            <section>
+              <h3>Outbound relationships</h3>
+              <div id="outbound-relationships" class="relationship-list"></div>
+            </section>
+            <section>
+              <h3>Inbound relationships</h3>
+              <div id="inbound-relationships" class="relationship-list"></div>
+            </section>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>

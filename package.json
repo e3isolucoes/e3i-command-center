@@ -1,0 +1,10 @@
+{
+  "name": "e3i-command-center",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/relationships.js && node --check src/app.js"
+  }
+}
