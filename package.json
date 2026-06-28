@@ -1,0 +1,7 @@
+{
+  "name": "e3i-command-center",
+  "private": true,
+  "dependencies": {
+    "@supabase/supabase-js": "^2.50.0"
+  }
+}
